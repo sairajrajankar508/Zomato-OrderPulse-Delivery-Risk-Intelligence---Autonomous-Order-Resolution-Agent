@@ -1,0 +1,8 @@
+feature,psi_test,alert_test,psi_festival,alert_festival
+kitchen_load_30m,0.0004,False,0.009,False
+zone_density_60m,0.0094,False,0.0359,False
+distance_km,0.0159,False,0.7132,True
+traffic_level,0.0005,False,0.8859,True
+bad_weather,0.0,False,0.0014,False
+promised_eta_min,0.0157,False,0.5957,True
+rider_speed_roll,0.0018,False,0.021,False

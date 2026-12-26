@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zomato-orderpulse"
+version = "1.0.0"
+description = "Delivery risk intelligence and autonomous order-resolution agent"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2", "numpy", "pyarrow", "pandera", "scipy",
+    "torch>=2.2", "scikit-learn", "lightgbm", "tensorboard", "matplotlib",
+    "sentence-transformers", "faiss-cpu", "rank-bm25", "langgraph",
+    "pydantic>=2.7", "pydantic-settings", "fastapi", "uvicorn", "httpx", "structlog",
+]
+
+[project.optional-dependencies]
+llm = ["anthropic"]
+dev = [
+    "pytest", "pytest-asyncio", "pytest-cov", "ruff", "mypy", "pandas-stubs",
+    "pre-commit", "nbformat", "nbclient", "ipykernel", "python-pptx",
+]
+
+[tool.setuptools.packages.find]
+include = ["orderpulse*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "D"]
+ignore = ["D105", "D203", "D213", "UP046", "UP047"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D"]
+"scripts/*" = ["E501"]
+"orderpulse/data/text_library.py" = ["E501"]
+"orderpulse/evaluation/report.py" = ["E501"]
+"orderpulse/agent/policy.py" = ["E501"]
+"orderpulse/agent/intent.py" = ["E501"]
+"orderpulse/agent/guardrails.py" = ["E501"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = [
+    "lightgbm.*", "faiss.*", "rank_bm25.*", "sentence_transformers.*", "sklearn.*", "scipy.*",
+    "matplotlib.*", "anthropic.*", "pyarrow.*", "pandera.*", "pptx.*", "nbformat.*", "nbclient.*",
+]
+ignore_missing_imports = true
+follow_imports = "skip"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.coverage.run]
+source = ["orderpulse"]

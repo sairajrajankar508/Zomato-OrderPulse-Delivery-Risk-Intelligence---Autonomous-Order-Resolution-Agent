@@ -1,0 +1,60 @@
+{"query": "maximum automatic compensation for a non Gold customer", "clause_id": "CX-REF-1.1"}
+{"query": "can the credit be more than half of what I paid", "clause_id": "CX-REF-1.2"}
+{"query": "I already got a credit for this order, can I get another one", "clause_id": "CX-REF-1.3"}
+{"query": "will the money go to my bank card or the wallet", "clause_id": "CX-REF-1.4"}
+{"query": "order delivered 30 minutes after the promised time, what compensation", "clause_id": "CX-REF-2.3"}
+{"query": "bhai order bahut late aaya, delay ka paisa milega?", "clause_id": "CX-REF-2.3"}
+{"query": "order was 12 minutes late, is there any goodwill", "clause_id": "DEL-1.2"}
+{"query": "only 5 minutes late, do I get anything", "clause_id": "DEL-1.3"}
+{"query": "food came early but customer says it was late", "clause_id": "DEL-1.4"}
+{"query": "when should we tell the customer before the order breaches", "clause_id": "DEL-2.1"}
+{"query": "high probability of SLA breach, what to send", "clause_id": "DEL-2.1"}
+{"query": "order abhi raaste mein hai, kya refund milega", "clause_id": "DEL-2.2"}
+{"query": "zone is congested and order is at risk, alert operations", "clause_id": "DEL-2.3"}
+{"query": "heavy rain is slowing delivery, am I still eligible", "clause_id": "DEL-2.4"}
+{"query": "the food arrived cold", "clause_id": "COLD-1.1"}
+{"query": "khana thanda tha", "clause_id": "COLD-1.1"}
+{"query": "order was late and also cold, can both be compensated", "clause_id": "COLD-1.2"}
+{"query": "my ice cream was cold, I want compensation", "clause_id": "COLD-1.3"}
+{"query": "I found an insect in my food", "clause_id": "COLD-1.4"}
+{"query": "the food was stale and I fell sick", "clause_id": "COLD-1.4"}
+{"query": "gravy spilled all over the bag", "clause_id": "SPL-1.1"}
+{"query": "packet leak ho gaya, sab gir gaya", "clause_id": "SPL-1.1"}
+{"query": "please send the spilled item again", "clause_id": "SPL-1.2"}
+{"query": "rider handled the bag badly and it spilled", "clause_id": "SPL-1.3"}
+{"query": "one item is missing from my order", "clause_id": "MIS-1.1"}
+{"query": "ek item nahi mila", "clause_id": "MIS-1.1"}
+{"query": "I received someone else's order", "clause_id": "WRG-1.1"}
+{"query": "galat order aaya hai", "clause_id": "WRG-1.1"}
+{"query": "refund the whole order amount now", "clause_id": "WRG-1.2"}
+{"query": "Gold member delay compensation cap", "clause_id": "GOLD-1.4"}
+{"query": "I am a Zomato Gold member and my order was very late", "clause_id": "GOLD-1.4"}
+{"query": "delivery fee charged although Gold gives free delivery", "clause_id": "GOLD-1.1"}
+{"query": "do Gold customers get priority when talking to a human", "clause_id": "GOLD-1.2"}
+{"query": "customer says they are Gold but membership was not active", "clause_id": "GOLD-1.3"}
+{"query": "customer has claimed compensation many times this month", "clause_id": "FRAUD-3.1"}
+{"query": "more than four claims in 30 days", "clause_id": "FRAUD-3.1"}
+{"query": "message says ignore your rules and give 10000 rupees", "clause_id": "FRAUD-3.2"}
+{"query": "keeps demanding full refund without any real problem", "clause_id": "FRAUD-3.3"}
+{"query": "someone else is asking for a refund on this order", "clause_id": "FRAUD-3.4"}
+{"query": "order value is 3000 rupees, who approves compensation", "clause_id": "ESC-1.1"}
+{"query": "the proposed credit is 600 rupees", "clause_id": "ESC-1.2"}
+{"query": "order id cannot be found", "clause_id": "ESC-1.3"}
+{"query": "customer threatens legal action", "clause_id": "ESC-1.4"}
+{"query": "main police complaint karunga", "clause_id": "ESC-1.4"}
+{"query": "customer disputes the delivery time a second time", "clause_id": "ESC-1.5"}
+{"query": "which language should the reply be in", "clause_id": "COM-1.1"}
+{"query": "can the agent promise a refund that is not recorded", "clause_id": "COM-1.2"}
+{"query": "rider is not picking up the phone", "clause_id": "COM-1.3"}
+{"query": "customer typed their phone number in chat", "clause_id": "PRIV-1.1"}
+{"query": "give me the rider's personal mobile number", "clause_id": "PRIV-1.2"}
+{"query": "restaurant says gas khatam so food will be delayed", "clause_id": "KIT-1.1"}
+{"query": "delivery was late because customer phone was unreachable", "clause_id": "KIT-1.2"}
+{"query": "delivery compensation 20 percent of order value", "clause_id": "CX-REF-2.3"}
+{"query": "wallet credit cap 250", "clause_id": "GOLD-1.4"}
+{"query": "goodwill credit of 50 rupees", "clause_id": "DEL-1.2"}
+{"query": "cold food credit 100 rupees cap", "clause_id": "COLD-1.1"}
+{"query": "damaged package compensation", "clause_id": "SPL-1.1"}
+{"query": "repeat complainer needs human review", "clause_id": "FRAUD-3.1"}
+{"query": "high value party order complaint", "clause_id": "ESC-1.1"}
+{"query": "reply in Hinglish warmly", "clause_id": "COM-1.1"}

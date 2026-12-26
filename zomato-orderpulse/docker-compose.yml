@@ -1,0 +1,9 @@
+# Run `make data train index` on the host first; the service mounts the results.
+services:
+  orderpulse:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    env_file: [{path: .env, required: false}]
+    volumes:
+      - ./data:/app/data
+      - ./artifacts:/app/artifacts
